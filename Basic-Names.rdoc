@@ -21,10 +21,8 @@ Name Object: {
 
 
 
-              -------------
-              EXAMPLE NAMES
-              -------------
-==DWARVES==
+=EXAMPLE NAMES
+==DWARVES
   Ingish Ecemnish,        "Bodice Tube-trade"
                           NOUN NOUN-NOUN
   Eral Gembishlor,        "Vessel seal_animal-tool"
@@ -39,7 +37,7 @@ Name Object: {
                           NOUN NOUN-NOUN
   Lokum Nazomzuglar       "Spear Dream-Ship"
   Zuglar Ostarkeskal      "Ship Bury-Shoot"
-==ELVES==
+==ELVES
   Lèma Ceralíceyi         "Hill Will-Petal"
   --Generated--
   Liceyi Sutheithafe,     "Petal Lesion-Fray"
@@ -49,7 +47,7 @@ Name Object: {
   Fuvi Menadirire,       "Fuvi Combined-Breaker"
   Cera Mobacuthe,         "Will Lurk-Ally"
   Moduve Tobafiali,      "Moduve Farm-Path"
-==HUMANS==
+==HUMANS
   --Generated--
   Zin Smoroinid,          "Zin Squatlong"
   Ngekil Etusaru,         "Ngekil Dwellhead"
@@ -57,7 +55,7 @@ Name Object: {
   Onust Imbotol,          "Onust Toneyear"
   Thabi Anothteshil,      "Thabi Godtalon"
   Ocba Juwogulco,         "Ocba Muckarch"
-==GOBLINS==
+==GOBLINS
   --Generated--
   Umsest Obmoklo,         "Umsest Frameache"
   Bungmo Obmunako,        "Bungmo Drabtorment"
@@ -67,9 +65,7 @@ Name Object: {
   Rodaz Osnusmlomu,       "Rodaz Stenchdiminished"
   Dozo Utostxoxo,         "Dozo Moleyoung"
 
-              ---------------------
-              FORGOTTEN BEAST NAMES
-              ---------------------
+==FORGOTTEN BEAST NAMES
   Ariyilithémeseye Vera                           The Y of Z
     royal-night-mole clam                         Y = royal-night-mole
     The Royal Night-Mole of Clams                 
@@ -106,27 +102,23 @@ Name Object: {
     Normally 1 or 2, occasionally 3. Further stats needed
     If it is 1 word, it should be a noun
     If it is 2 or 3 words, the first one should have an ADJ form
-  Pick a form for the FB's name and generat the pieces as needed
+  Pick a form for the FB's name and generate the pieces as needed
 
-              ------------------------
-              RULES FOR CHOOSING NAMES
-              ------------------------
+==RULES FOR CHOOSING NAMES
+  First Names are always nouns
+  Second Names are always two-word pairs and can be any combination of word types
+    Noun-Noun, Adjective-Noun, and Verb-Noun appear to be the most common
+  Each race has its own sphere of names to pick from. These spheres are listed in language_SYM and the sphere rules are listed in entity_default. 
+  Dwarves pick from the ARTIFICE and EARTH group (231 possible names?) and their last names avoid use of the FLOWERY (and other culled) group
 
-First Names are always nouns
-Second Names are always two-word pairs and can be any combination of word types
-  Noun-Noun, Adjective-Noun, and Verb-Noun appear to be the most common
-
-Each race has its own sphere of names to pick from. These spheres are listed in language_SYM and the sphere rules are listed in entity_default. 
-Dwarves pick from the ARTIFICE and EARTH group (231 possible names?) and their last names avoid use of the FLOWERY (and other culled) group
-
-    TAKEN FROM THE WIKI
+==TAKEN FROM THE WIKI
       Dwarf first names come from a combination of symbol sets as defined in the raw file language_SYM.txt.
       175 Dwarf names = (ARTIFICE ∪ EARTH) \ (DOMESTIC ∪ FLOWERY ∪ NEGATOR ∪ NEGATIVE ∪ UGLY ∪ EVIL) 
       First names also need to have [THE_NOUN_SING] in their language_words.txt entry. This filters out an additional 10, leaving a total of 165 valid names.[1]
       Valid Names:
         Aban 	Adil 	Alåth 	Amost 	Asmel 	Asob 	Ast 	Astesh 	Asën 	Athel Atír 	Atîs 	Avuz 	Ber 	Besmar 	Bim 	Bomrek 	Bëmbul 	Catten 	Cerol Cilob 	Cog 	Dakost 	Dastot 	Datan 	Deduk 	Degël 	Deler 	Dodók 	Domas Doren 	Ducim 	Dumat 	Dumed 	Dîshmab 	Dôbar 	Edzul 	Edëm 	Endok 	Eral Erib 	Erush 	Eshtân 	Etur 	Fath 	Feb 	Fikod 	Geshud 	Goden 	Id Iden 	Ilral 	Imush 	Ineth 	Ingish 	Inod 	Kadol 	Kadôl 	Kel 	Kib Kikrost 	Kivish 	Kogan 	Kogsak 	Kol 	Kosoth 	Kulet 	Kumil 	Kûbuk 	Led Libash 	Likot 	Limul 	Litast 	Logem 	Lokum 	Lolor 	Lorbam 	Lòr 	Mafol Mebzuth 	Medtob 	Melbil 	Meng 	Mestthos 	Minkot 	Mistêm 	Moldath 	Momuz 	Monom Mosus 	Mörul 	Mûthkat 	Nil 	Nish 	Nomal 	Obok 	Oddom 	Olin 	Olon Onget 	Onol 	Rakust 	Ral 	Reg 	Rigòth 	Rimtar 	Rith 	Rovod 	Rîsen Sarvesh 	Sazir 	Shem 	Shorast 	Sibrek 	Sigun 	Sodel 	Solon 	Stinthäd 	Stodir Stukos 	Stâkud 	Såkzul 	Tekkud 	Thob 	Tholtig 	Thîkut 	Tirist 	Tobul 	Tosid Tulon 	Tun 	Ubbul 	Udib 	Udil 	Unib 	Urdim 	Urist 	Urvad 	Ushat Ustuth 	Uvash 	Uzol 	Vabôk 	Vucar 	Vutok 	Zan 	Zaneg 	Zas 	Zasit Zefon 	Zon 	Zuglar 	Zulban 	Zuntîr 	Zutthan 	Äs 	Åblel 	Èrith 	Èzum Îton 	Ïngiz 	Ïteb 	Ònul 	Ùshrir 
-      Epithets
-        When a creature scores five notable kills (typically creatures belonging to a civilization, but also any creature that has scored a notable kill itself), it is given an epithet by its civilization. The epithet is most often two names, but can also occasionally be one, though each of these names can be a compound word. The words appear to be selected somewhat randomly, leading to epithets that translate as gibberish such as "the Hardy Ring-Cobra of Dashing". On occasion, the epithet can be surprisingly apt. The epithet is translated in the same places the creature's second name is translated.
+==Epithets
+  When a creature scores five notable kills (typically creatures belonging to a civilization, but also any creature that has scored a notable kill itself), it is given an epithet by its civilization. The epithet is most often two names, but can also occasionally be one, though each of these names can be a compound word. The words appear to be selected somewhat randomly, leading to epithets that translate as gibberish such as "the Hardy Ring-Cobra of Dashing". On occasion, the epithet can be surprisingly apt. The epithet is translated in the same places the creature's second name is translated.
       Animal and megabeast names
         Animals who are not pets can gain a name by acquiring notable kills or becoming an enemy of a civilization. The language of the animal's name is determined by the civilization that named it, though the relationship is not always straightforward--a wild crundle that kills an elven-named forgotten beast at a dwarven site may receive an elven name, for instance. Most animals who acquire a name in world generation do not ever acquire additional ones, though it is possible. Animals can acquire multiple names more frequently either in fortress mode by killing your dwarves, invaders, or uninvited guests, or in adventurer mode by killing your adventurers or members of their parties.
         Megabeasts acquire names in an unusual fashion. Unlike other creatures, they do not have a parent civilization. However, all megabeasts have at least one name and typically have more, up to four. Megabeasts appear to gain their original names from the first civilization they have contact with, and in most cases gain epithets from conflict with others. Megabeasts with only one or two names have likely led uneventful lives.
@@ -135,44 +127,28 @@ Dwarves pick from the ARTIFICE and EARTH group (231 possible names?) and their l
         Trees near elven settlements may also be named, though this currently has no known effect. 
 
 ALL VALID TOKENS (for entities, not sites or battles):
-    "flowery", "nature", "primitive", "holy", "evil", "negator", "magic", "violent", "peace", "ugly", "death", "old", "subordinate", "leader", "new", "domestic", "mythic", "artifice", "color", 
-    "mystery", "negative", "romantic", "assertive", "aquatic", "protect", "restrain", "thought", "wild", "earth", "good", "balance", "boundary", "dance", "darkness", "light", "order", "festival", 
-    "family", "fire", "food", "freedom", "games", "luck", "music", "sky", "silence", "trade", "travel", "truth", "wealth"
+    "flowery", "nature", "primitive", "holy", "evil", "negator", "magic", "violent", "peace", "ugly", "death", "old", "subordinate", "leader", "new", "domestic", "mythic", "artifice", "color", "mystery", "negative", "romantic", "assertive", "aquatic", "protect", "restrain", "thought", "wild", "earth", "good", "balance", "boundary", "dance", "darkness", "light", "order", "festival", "family", "fire", "food", "freedom", "games", "luck", "music", "sky", "silence", "trade", "travel", "truth", "wealth"
 
 DWARVES:
   PREFERRED:  "artifice", "earth"
-  UNUSUAL?:   "nature", "primitive", "holy", "magic", "violent", "peace", "death", "old", "leader", "new", "mythic", "color", "mystery", "romantic", "assertive", "aquatic", "protect", "restrain", 
-              "thought", "wild", "good", "balance", "boundary", "dance", "darkness", "light", "order", "festival", "family", "fire", "food", "freedom", "games", "luck", "music", "sky", "silence", 
-              "trade", "travel", "truth", "wealth"
   FORBIDDEN:  "domestic", "subordinate", "evil", "flowery", "negative", "ugly", "negator"
 
 HUMANS:
   PREFERRED:  Humans pick from the entire naming pool
   FORBIDDEN:  "subordinate", "evil", "negative", "ugly", "negator"
 
-            --------------
-            CENSUS RESULTS
-            --------------
 
+==CENSUS RESULTS
   RESEARCH :  A survey of 3829 dwarves in a newly-generated world yielded a pool of 249 unique names
-              Out of 3829 generated dwarves, 89 had non-dwarven names
-                Of these, 4 were Goblin and 85 were Human
-              Chance of having a foreign name:  (2.32%)
-              Chance of having a human name:    (2.22%)
-              Chance of having a goblin name:   (0.1 %)
-              Chance of having an elf name:     (0.0 %)
+  Out of 3829 generated dwarves, 89 had non-dwarven names
+    Of these, 4 were Goblin and 85 were Human
+  Chance of having a foreign name:  (2.32%)
+  Chance of having a human name:    (2.22%)
+  Chance of having a goblin name:   (0.1 %)
+  Chance of having an elf name:     (0.0 %)
 
 
-    NAMES:    ["aban", "ablel", "abuth", "acal", "adil", "ado", "alath", "amkash", "amost", "amsan", "ape", "as", "asen", "asi", "asmel", "asob", "aspa", "ast", "astesh", "athel", "ather", "atir", "atis", "ato", "avuz", "bekat", "bembul", "ber", "besmar", "bim", "bomrek", "busla", "buslon", "catten", "cerol", "ciko", "cil", "cilob", "cog", "cogith", "dakost", "dap", "dastot", "datan", "deduk", "degel", "deler", "dishmab", "dobar", "dodok", "dof", "domas", "doren", "dostngosp", "ducim", "dumat", "dumed", "edem", "edzul", "eman", "endok", "eral", "erib", "erith", "erush", "eshtan", 
-              "etur", "ezif", "ezum", "fanu", "fath", "fathri", "feb", "fikod", "galel", "gatshi", "gaval", "geno", "geshud", "gib", "gipest", "girus", "goden", "hathur", "icop", "id", "iden", "ilral", "imi", 
-              "imush", "ineth", "ingish", "ingiz", "inod", "inspuz", "irum", "isdi", "islas", "iteb", "ithbi", "ithra", "iton", "jath", "jathbi", "jonu", "kadol", "kammat", "kel", "kes", "kib", "kikrost", 
-              "kivish", "kiwan", "kogan", "kogsak", "kol", "kosoth", "kozi", "kubuk", "kulet", "kumil", "kupe", "lasod", "led", "libash", "likot", "limul", "litast", "logem", "lokum", "lolor", "lor", "lorbam", 
-              "mafol", "mebzuth", "medtob", "melbil", "meng", "mestthos", "minkot", "mirding", "mistem", "mokun", "moldath", "momuz", "monom", "morul", "mosus", "munosh", "muthkat", "naquuv", "naspa", "ngahen", 
-              "ngokang", "nil", "nimu", "nish", "nomal", "obok", "oce", "oddom", "olin", "olon", "onget", "ongi", "onmo", "onol", "onul", "osush", "pictham", "quenir", "rakust", "ral", "ramul", "ras", "reg", 
-              "renal", "rigoth", "rimtar", "risen", "rith", "rorec", "rovod", "rushan", "sakzul", "sarvesh", "sazir", "senre", "shem", "shorast", "sibrek", "sigun", "sodel", "solon", "stakud", 
-              "stinthad", "stodir", "stral", "strodno", "strospi", "stukos", "tar", "tekkud", "thikut", "thob", "tholtig", "thomo", "thudu", "thuthu", "tirist", "tis", "tobul", "tol", "tosid", "tulon", "tun", 
-              "tunem", "tura", "ubbul", "udib", "udil", "unib", "urdim", "urir", "urist", "urvad", "ushat", "ushrir", "uso", "ustuth", "uvash", "uzol", "vabok", "vucar", "vutok", "wimad", "zan", "zaneg", "zas", 
-              "zasit", "zefon", "zicab", "zon", "zuglar", "zulban", "zuntir", "zuso", "zutthan"]
+    NAMES:    ["aban", "ablel", "abuth", "acal", "adil", "ado", "alath", "amkash", "amost", "amsan", "ape", "as", "asen", "asi", "asmel", "asob", "aspa", "ast", "astesh", "athel", "ather", "atir", "atis", "ato", "avuz", "bekat", "bembul", "ber", "besmar", "bim", "bomrek", "busla", "buslon", "catten", "cerol", "ciko", "cil", "cilob", "cog", "cogith", "dakost", "dap", "dastot", "datan", "deduk", "degel", "deler", "dishmab", "dobar", "dodok", "dof", "domas", "doren", "dostngosp", "ducim", "dumat", "dumed", "edem", "edzul", "eman", "endok", "eral", "erib", "erith", "erush", "eshtan", "etur", "ezif", "ezum", "fanu", "fath", "fathri", "feb", "fikod", "galel", "gatshi", "gaval", "geno", "geshud", "gib", "gipest", "girus", "goden", "hathur", "icop", "id", "iden", "ilral", "imi", "imush", "ineth", "ingish", "ingiz", "inod", "inspuz", "irum", "isdi", "islas", "iteb", "ithbi", "ithra", "iton", "jath", "jathbi", "jonu", "kadol", "kammat", "kel", "kes", "kib", "kikrost", "kivish", "kiwan", "kogan", "kogsak", "kol", "kosoth", "kozi", "kubuk", "kulet", "kumil", "kupe", "lasod", "led", "libash", "likot", "limul", "litast", "logem", "lokum", "lolor", "lor", "lorbam", "mafol", "mebzuth", "medtob", "melbil", "meng", "mestthos", "minkot", "mirding", "mistem", "mokun", "moldath", "momuz", "monom", "morul", "mosus", "munosh", "muthkat", "naquuv", "naspa", "ngahen", "ngokang", "nil", "nimu", "nish", "nomal", "obok", "oce", "oddom", "olin", "olon", "onget", "ongi", "onmo", "onol", "onul", "osush", "pictham", "quenir", "rakust", "ral", "ramul", "ras", "reg", "renal", "rigoth", "rimtar", "risen", "rith", "rorec", "rovod", "rushan", "sakzul", "sarvesh", "sazir", "senre", "shem", "shorast", "sibrek", "sigun", "sodel", "solon", "stakud", "stinthad", "stodir", "stral", "strodno", "strospi", "stukos", "tar", "tekkud", "thikut", "thob", "tholtig", "thomo", "thudu", "thuthu", "tirist", "tis", "tobul", "tol", "tosid", "tulon", "tun", "tunem", "tura", "ubbul", "udib", "udil", "unib", "urdim", "urir", "urist", "urvad", "ushat", "ushrir", "uso", "ustuth", "uvash", "uzol", "vabok", "vucar", "vutok", "wimad", "zan", "zaneg", "zas", "zasit", "zefon", "zicab", "zon", "zuglar", "zulban", "zuntir", "zuso", "zutthan"]
 
 NAME STATS (out of 3829):
   abuth x1 HUMAN
@@ -269,7 +245,7 @@ DWARVEN NAMES
   asën       x12 EARTH
   asmel      x30 ARTIFICE TRADE
   asob       x12 ARTIFICE
-  ast		     x24 ARTIFICE VIOLENT
+  ast	     x24 ARTIFICE VIOLENT
   astesh     x19 ARTIFICE PRIMITIVE VIOLENT
   athel      x14 ARTIFICE MAGIC
   atír       x24 ARTIFICE COLOR
@@ -324,7 +300,7 @@ DWARVEN NAMES
   ïteb       x18 ARTIFICE
   îton       x27 ARTIFICE
   kadol	     x44 ARTIFICE VIOLENT
-  kadôl 		     EARTH WEALTH (LegendsBrowser had both 'kadol's listed under the same name, so I'm not sure how many of each were picked)
+  kadôl 	EARTH WEALTH (LegendsBrowser had both 'kadol's listed under the same name, so I'm not sure how many of each were picked)
   kel        x19 ARTIFICE
   kib        x48 ARTIFICE RESTRAIN
   kikrost    x14 ARTIFICE PROTECT
